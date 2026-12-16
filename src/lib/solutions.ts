@@ -86,9 +86,21 @@ export const SOLUTIONS: Solution[] = [
     ],
     "exemplars": [
       {
+        "name": "Saint Ann, Mother of Sorrows & Our Lady of Perpetual Help",
+        "place": "Elgin, Apache & Sterling, OK",
+        "note": "One shared first-visit guide answers all seven newcomer questions for three churches at once, with the practical details kept distinct church by church (7 of 7).",
+        "href": "/parish/saint-ann-church-elgin-ok"
+      },
+      {
+        "name": "Saint Isidore",
+        "place": "Fayetteville, NC",
+        "note": "A full visitor FAQ — arrival, dress, children, what to do at Mass, and Communion — answers all seven newcomer questions (7 of 7).",
+        "href": "/parish/saint-isidore-fayetteville-nc"
+      },
+      {
         "name": "St. Hilary",
         "place": "Tiburon, CA",
-        "note": "Its \"I'm New\" page answers more of the seven questions in one place than any parish in the audit (4 of 7).",
+        "note": "Its \"I'm New\" page gathers four of the seven questions in one place (4 of 7).",
         "href": "/parish/st-hilary-tiburon-ca"
       },
       {
