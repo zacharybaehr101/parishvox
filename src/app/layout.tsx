@@ -213,6 +213,7 @@ function SiteFooter() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
             <a href="/exemplars">Exemplars</a>
             <a href="/solutions">Solutions</a>
+            <a href="/for-dioceses">For Dioceses</a>
             <a href="/pricing">Pricing</a>
             <a href="/about">About</a>
           </div>
