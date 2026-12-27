@@ -14,7 +14,8 @@ export default async function DiocesesPage() {
           <p>
             All {sorted.length} Latin-rite dioceses in the ParishVox roster — parish counts and
             how many of their parishes have a verified website on file. Coverage grows as the
-            fill pass verifies the remaining parishes.
+            fill pass verifies the remaining parishes. Diocesan offices:{' '}
+            <a href="/for-dioceses">license and Deep Dive options for your whole diocese</a>.
           </p>
         </div>
         <table className="table">
