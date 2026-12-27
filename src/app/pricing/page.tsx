@@ -125,7 +125,9 @@ export default function PricingPage() {
           contact us and we&apos;ll set your plan, your chosen parish or diocese, and your
           seats. Online checkout (Stripe) follows; the access rules won&apos;t change.
           Diocese coverage note: a diocese plan includes every parish we&apos;ve audited
-          there today, plus every future audit in that diocese automatically.
+          there today, plus every future audit in that diocese automatically. Diocesan
+          offices: see <a href="/for-dioceses">the diocese license and Deep Dive options</a>{' '}
+          — every parish included, annual invoice, your own criteria as a checklist report.
         </p>
       </div>
     </section>
